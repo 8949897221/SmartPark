@@ -1,0 +1,13 @@
+{
+    "dark_mode": true,
+    "email_notifications": false,
+    "push_notifications": true,
+    "language": "English",
+    "search_radius": 5,
+    "vehicle_type": "Car",
+    "auto_booking": false,
+    "booking_reminders": true,
+    "map_provider": "OpenStreetMap",
+    "show_traffic": true,
+    "satellite_view": false
+}

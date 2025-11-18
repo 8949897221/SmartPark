@@ -1,0 +1,4 @@
+Lot ID,Location,Availability,Distance (km),Type,Confidence (%)
+TM003,Taj Mahal South Gate Parking,45,0.1,public,95
+TM002,Taj Mahal West Gate Parking,44,0.1,public,95
+TM001,Taj Mahal East Gate Parking,42,0.0,public,95
